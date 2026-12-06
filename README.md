@@ -88,7 +88,6 @@ git clone https://github.com/Abidalfakhri/Proyek-Kelompok-BI.git
 cd Proyek-Kelompok-BI
 ```
 
-Ganti `USERNAME` dan `NAMA-REPOSITORY` sesuai alamat repository GitHub yang digunakan.
 
 ### 2. Install library
 
