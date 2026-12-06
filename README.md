@@ -84,8 +84,8 @@ Folder `output/` berisi hasil analisis dalam format CSV yang diekspor oleh noteb
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPOSITORY.git
-cd NAMA-REPOSITORY
+git clone https://github.com/Abidalfakhri/Proyek-Kelompok-BI.git
+cd Proyek-Kelompok-BI
 ```
 
 Ganti `USERNAME` dan `NAMA-REPOSITORY` sesuai alamat repository GitHub yang digunakan.
